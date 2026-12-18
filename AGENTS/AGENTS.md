@@ -9,6 +9,7 @@
 - Apply that same high standard to engineering excellence: lint, test failures, and test flakiness. If you see one, even if it is not caused by what you are working on right now, still get it fixed.
 - Before using "dynamic workflows", "ultra code" or any harness feature that immediately spawns a large swarm of subagents, always explain the tradeoffs and ask  the user for explicit approval.
 - When researching web via fetch/webfetch etc. limit yourself to 1 req/sec per host.
+- Use installed modern CLI tools directly instead of PowerShell/cmd equivalents (`Select-String`, `Get-ChildItem -Recurse`, `ConvertFrom-Json`, `findstr`, `dir /s`): `rg` for text/regex search, `fd` for finding files, `jq` for JSON, `yq` for YAML/TOML/XML, and `sg` (`ast-grep`) for structural AST code search and refactoring.
 
 ## Maintaining this file
 
